@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Breast Cancer AI Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🧬 Breast Cancer AI Predictor</h1>
+        <p class="sub">Enter cell features to predict diagnosis</p>
+
+        <div class="grid">
+
+            <input type="number" id="f1" placeholder="Clump Thickness">
+            <input type="number" id="f2" placeholder="Cell Size">
+            <input type="number" id="f3" placeholder="Cell Shape">
+            <input type="number" id="f4" placeholder="Marginal Adhesion">
+            <input type="number" id="f5" placeholder="Epithelial Size">
+            <input type="number" id="f6" placeholder="Bare Nuclei">
+            <input type="number" id="f7" placeholder="Bland Chromatin">
+            <input type="number" id="f8" placeholder="Normal Nucleoli">
+            <input type="number" id="f9" placeholder="Mitoses">
+
+        </div>
+
+        <button onclick="generateRandom()">🎲 Random Test Data</button>
+
+        <button onclick="predict()" id="btn">Predict</button>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="result" class="result">Result: --</div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
